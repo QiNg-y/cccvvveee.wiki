@@ -5,11 +5,11 @@
     --CMS2
 
 # Environment acquisition mode
-Environmental source address: https://github.com/DevvitIO/CMS2/tree/master
-Build the website source code: the content of the website folder
-CMS version: V 1.0
-PHP version at the time of audit: 5.6.27
-Database version during audit: 5.5.53
+1. Environmental source address: https://github.com/DevvitIO/CMS2/tree/master
+2. Build the website source code: the content of the website folder
+3. CMS version: V 1.0
+4. PHP version at the time of audit: 5.6.27
+5. Database version during audit: 5.5.53
 
 # Description
 The configuration file that connects the site to the database is not controlled. Therefore, attackers can remotely access the file and obtain the file content, resulting in information leakage.
