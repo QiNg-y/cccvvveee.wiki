@@ -10,6 +10,7 @@
 3. CMS version: V 1.0
 4. PHP version at the time of audit: 5.6.27
 5. Database version during audit: 5.5.53
+6. Dockerfile and source file download address: https://github.com/QiNg-y/cccvvveee/blob/main/docker-cms2.zip
 
 # Description
 The configuration file that connects the site to the database is not controlled. Therefore, attackers can remotely access the file and obtain the file content, resulting in information leakage.
